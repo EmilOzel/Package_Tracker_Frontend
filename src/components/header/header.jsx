@@ -1,10 +1,13 @@
 import './header.css'
 
-function Header() {
+function Header({ loggedIn, logout }) {
   return (
     <header className="header">
       <h1>Package Delivery Tracker</h1>
-      <button>Log ud</button>
+
+      {loggedIn && (
+        <button onClick={logout}>Log ud</button>
+      )}
     </header>
   )
 }
