@@ -4,7 +4,7 @@ import TrackingSearch from '../components/trackingsearch/trackingsearch'
 import ParcelResult from '../components/parcelresult/parcelresult'
 import facade from '../apifacade'
 
-export default function Home() {
+export default function Home({loggedIn, logout}) {
   const [parcel, setParcel] = useState(null)
   const [error, setError] = useState('')
 
@@ -24,7 +24,7 @@ export default function Home() {
 
   return (
     <div>
-      <Header />
+      <Header loggedIn={loggedIn} logout={logout} />
       <TrackingSearch findParcel={findParcel} />
 
       {error && <p>{error}</p>}

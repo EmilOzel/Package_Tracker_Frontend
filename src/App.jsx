@@ -54,7 +54,7 @@ if (loggedIn) {
     <BrowserRouter>
       <Routes>
         <Route element={<Layout/>}>
-          <Route path="/" element={<Home/>} />
+          <Route path="/" element={<Home loggedIn={loggedIn} logout={logout} />} />
 
           <Route path="/login" element={loginPage} />    
           <Route path="/register" element={<Register />} /> 
