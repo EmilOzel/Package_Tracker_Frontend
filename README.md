@@ -7,6 +7,6 @@ pakker. Medarbejdere kan opdatere leveringsstatus.
 Frontend er bygget med React, React Router og CSS Modules
 og kommunikerer med et Java-backend-API via JWT-login.
 
-## Live demo
+## Deployet demo
 
-[Åbn Package Delivery Tracker](https://tracker.ozeldemo.dk)
+https://tracker.ozeldemo.dk
