@@ -1,0 +1,30 @@
+.navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  background-color: #6870e8;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;
+}
+
+.content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.footer {
+  padding: 20px;
+  text-align: center;
+}
+
+.navigation a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}

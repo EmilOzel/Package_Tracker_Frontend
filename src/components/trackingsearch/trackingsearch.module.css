@@ -1,0 +1,14 @@
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
